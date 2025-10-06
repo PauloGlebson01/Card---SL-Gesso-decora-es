@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Card Profile | Sérgio Fernandes - SL Gesso & Decoração </title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <div id="container">
+
+    <!-- Perfil -->
+    <div id="profile">
+      <img src="./assets/Gesso-decoracao-perfil.jpeg" alt="Foto do Profissional de Gesso e Decoração">
+      <h2> Sérgio Fernandes </h2>
+      <p> Especialista em Gesso & Decoração </p>
+    </div>
+
+   <!-- Navegação / Ações -->
+<nav>
+  <ul class="menu">
+
+    <!-- WhatsApp -->
+    <li>
+      <a href="https://api.whatsapp.com/send?phone=5583987906594&text=Olá,%20gostaria%20de%20um%20orçamento%20para%20gesso%20e%20decoração"
+        target="_blank" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp" style="color:green; margin-right:5px;"></i>
+        WhatsApp
+      </a>
+    </li>
+
+    <!-- Instagram -->
+    <li>
+      <a href="https://www.instagram.com/s.l.gesso_e_decoracoes" target="_blank" aria-label="Instagram">
+        <i class="fa-brands fa-instagram" style="color:#E4405F; margin-right:5px;"></i>
+        Instagram
+      </a>
+    </li>
+
+    <!-- YouTube -->
+    <li>
+      <a href="https://www.youtube.com/@S.L.gessoedecoracoes" target="_blank" aria-label="YouTube">
+        <i class="fa-brands fa-youtube" style="color:#FF0000; margin-right:5px;"></i>
+        YouTube
+      </a>
+    </li>
+
+    <!-- Serviços -->
+    <li>
+      <a href="./servicos.html" target="_blank" aria-label="Serviços de Gesso e Decoração">
+        <i class="fa-solid fa-ruler-combined" style="color:#16a34a; margin-right:5px;"></i>
+        Serviços
+      </a>
+    </li>
+
+    <!-- Solicitar Orçamento -->
+    <li>
+      <a href="#form-orcamento" onclick="document.getElementById('form-orcamento').style.display='block'">
+        <i class="fa-solid fa-file-invoice-dollar" style="color:#f59e0b; margin-right:5px;"></i>
+        Solicitar Orçamento
+      </a>
+    </li>
+
+    <!-- Formulário de Orçamento (oculto até clicar) -->
+    <div id="form-orcamento">
+      <h2>Solicitação de Orçamento</h2>
+
+      <form id="orcamentoForm">
+        <label for="nome">Nome Completo *</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail *</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefone">Telefone/WhatsApp *</label>
+        <input type="tel" id="telefone" name="telefone" required>
+
+        <label for="servico">Serviço Desejado *</label>
+        <select id="servico" name="servico" required>
+          <option value="">Selecione...</option>
+          <option value="Gesso">Gesso</option>
+          <option value="Decoração">Decoração</option>
+          <option value="Projetos Personalizados">Projetos Personalizados</option>
+        </select>
+
+        <label for="metragem">Metragem do Projeto (m²) *</label>
+        <input type="number" id="metragem" name="metragem" placeholder="Ex: 45" min="1" required>
+
+        <label for="ambientes">Ambientes Inclusos</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="ambientes" value="Sala"> Sala</label>
+          <label><input type="checkbox" name="ambientes" value="Quarto"> Quarto</label>
+          <label><input type="checkbox" name="ambientes" value="Cozinha"> Cozinha</label>
+          <label><input type="checkbox" name="ambientes" value="Banheiro"> Banheiro</label>
+          <label><input type="checkbox" name="ambientes" value="Outros"> Outros</label>
+        </div>
+
+        <label for="detalhes">Detalhes do Projeto</label>
+        <textarea id="detalhes" name="detalhes" rows="5"></textarea>
+
+        <label for="prazo">Prazo Estimado</label>
+        <select id="prazo" name="prazo">
+          <option value="">Selecione</option>
+          <option value="Urgente (até 7 dias)">Urgente (até 7 dias)</option>
+          <option value="15-30 dias">Médio prazo (15-30 dias)</option>
+          <option value="+30 dias">Planejado (+30 dias)</option>
+        </select>
+
+        <div class="botoes">
+          <button type="submit" class="btn-enviar">Enviar pelo WhatsApp</button>
+          <button type="button" class="btn-cancelar"
+            onclick="document.getElementById('form-orcamento').style.display='none'">Cancelar</button>
+        </div>
+      </form>
+    </div>
+
+  </ul>
+</nav>
+
+    <footer>
+      &copy; 2025 Sérgio Fernandes | SL Gesso & Decoração - Todos os direitos reservados
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
